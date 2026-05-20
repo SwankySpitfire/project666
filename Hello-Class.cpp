@@ -9,7 +9,7 @@ int main(void){
 
     std::cout << "Welcome to ESE! Our members are:" << std::endl;
 
-    for(auto member = names.begin(); member != names.end(); ++member){
-        std::cout << *member << std::endl;
+    for(auto member : names){
+        std::cout << member << std::endl;
     }
 }
